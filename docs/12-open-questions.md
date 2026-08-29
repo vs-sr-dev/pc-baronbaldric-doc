@@ -3,6 +3,18 @@
 Each one has the measurement that would settle it, and — the part that saves
 the next person time — **what was already tried and what it returned**.
 
+**Update.** Questions **3** and **4** are now closed and question **1** is
+narrowed, all three by the sequel,
+[pc-mystictowers-doc](https://github.com/vs-sr-dev/pc-mystictowers-doc). The
+original text of each is left exactly as it was written and the resolution is
+appended underneath it, because what was tried and failed here is still the
+useful part. The other eight are untouched, and question 9 in particular can
+never be touched by that archive: its ZIP layer overwrote every file date with
+a format constant, so no timestamp evidence survives there at all. What it does
+supply for question 9 is a worked example of the cheap container test this page
+wished for and could not run — see
+[pc-mystictowers-doc, docs/02](https://github.com/vs-sr-dev/pc-mystictowers-doc/blob/main/docs/02-one-timestamp-seven-times.md).
+
 ---
 
 ## 1. Who wrote the two loose 240-byte score files?
@@ -35,6 +47,28 @@ belong to two different programs built from the same source tree. Failing that,
 disassembling `_BALDRIC.EXE`'s three references to `baldric.hsc` and finding
 the record size it actually writes; that is a genuine reverse-engineering job
 and out of scope here.
+
+### NARROWED, not closed — the sequel has a third format
+
+*Mystic Towers* does write a score table, `HISCORES.TAB`, and it matches
+**neither** of the two here:
+
+| | total bytes | records | record size | name field | score |
+|---|---:|---:|---:|---|---|
+| loose `.HSC`/`.LSG` | 240 | 10 | 24 | `string[11]`, reading `EMPTY` | 12 bytes of payload |
+| packaged `.HSC` | 105 | 5 | 21 | — | **big**-endian |
+| *Mystic Towers* `HISCORES.TAB` | 125 | 5 | 25 | `string[20]` | **little**-endian |
+
+Five records is the only thing the sequel shares with the packaged format, and
+`EMPTY` does not occur in that archive either. Its five default entries are
+`Darren`, `Steve`, `Lindsay`, `Steven` and `Baldric` — the four credited
+developers and the protagonist.
+
+What that disposes of is the tidiest hypothesis: that one of the two formats
+here was "the engine's" and would recur in the sequel. Neither recurred, and
+the sequel is a different engine by a different studio anyway
+([pc-mystictowers-doc, docs/11](https://github.com/vs-sr-dev/pc-mystictowers-doc/blob/main/docs/11-vs-baronbaldric.md)),
+so it was never a strong test. The question stands.
 
 ---
 
@@ -88,6 +122,29 @@ say `Work`. The level files carry no strings at all. The linker map names seven
 music editor written on a 68000 machine would explain all four cases at once,
 and that is a hypothesis, not a finding.
 
+### CLOSED — the hypothesis was right, and the sequel shows the seam
+
+Question 4 is closed (below) and it closes this one with it: the other
+toolchain was a 68000 machine, because `AmBk` is an **AMOS** bank and AMOS ran
+on the Amiga.
+
+The sequel does better than confirm it — it exposes the seam inside single
+structs. In *Mystic Towers*' container the AMOS sprite header is
+`[width in WORDS][height][depth][hotspot x][hotspot y]` **big**-endian, and the
+converted DOS sprite header, for the same artwork in the same file, is the same
+five fields **little**-endian with the width in pixels. Its digitised-sound
+entries carry a **big-endian sample rate four bytes in front of a
+little-endian length**. Its credits name the split in words: *Amiga
+Programming — Steve Hovelroud / PC conversion — Darren Baker*.
+
+That is a different studio (Animation FX, not CTV-Link) doing the same thing,
+so what it establishes is a practice rather than a fact about these particular
+developers: assets authored on an Amiga, shipped into a DOS build with their
+byte order intact, and swapped on load.
+
+See
+[pc-mystictowers-doc, docs/07](https://github.com/vs-sr-dev/pc-mystictowers-doc/blob/main/docs/07-the-amiga-inside.md).
+
 ---
 
 ## 4. What is `AmBk`?
@@ -112,6 +169,32 @@ length, an eight-byte name field reading `Work`, and a two-byte event stream
 
 **What would settle it:** any other file with the same magic, from any program.
 Four ASCII bytes are a searchable thing.
+
+### CLOSED — it is the AMOS memory-bank magic
+
+The sequel supplied the second sample and a sibling magic besides.
+[pc-mystictowers-doc](https://github.com/vs-sr-dev/pc-mystictowers-doc)
+measures **46 `AmBk` members and 10 `AmSp`** in *Mystic Towers*' container:
+`AmBk` is the AMOS memory bank and `AmSp` the AMOS sprite bank, AMOS being the
+Amiga BASIC dialect. Both parse to completion there —
+`(length & 0x7FFFFFFF) + 12 == member size` on 46 of 46 once the top bit is
+read as AMOS's chip-memory flag, and the sprite chain plus a 32-entry `$0RGB`
+palette on 10 of 10. The eight-byte name field's `Work` is AMOS's own stock
+bank name, which is why all eleven members here say it. And the magic is absent
+from *Mystic Towers*' executables too, on a second title, confirming that it
+belongs to the writer and not the reader.
+
+See
+[pc-mystictowers-doc, docs/07](https://github.com/vs-sr-dev/pc-mystictowers-doc/blob/main/docs/07-the-amiga-inside.md).
+
+**What this does not settle**, and is worth someone's afternoon: whether these
+eleven members *here* also close under the corrected AMOS bank arithmetic.
+`tools/amos.py` in that repository will answer it in one run against
+`_work/x/BALDRIC`. If they do, "an unidentified FM music format" becomes "AMOS
+memory banks holding something", which is a far better-posed question — AMOS's
+own music bank format is documented, and `MUSIC.DTA` plus `DT0`…`DT9` at 680
+bytes each with a first event byte never exceeding 5 would be the thing to test
+against it.
 
 ---
 

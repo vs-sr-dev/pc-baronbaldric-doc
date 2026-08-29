@@ -129,8 +129,17 @@ somewhere else.** `.BNK` is also the AdLib instrument bank extension: no
 `ADLIB-` signature in any of the three. `.HSC` is also the HSC-Tracker module
 extension: an HSC instrument table alone is 1,536 bytes and this file is 240.
 Both negatives are clean — and the eleven members that genuinely carry FM music
-data open with a four-byte magic, `AmBk`, that **has not been identified**, in
-a big-endian field order that three other formats in this game share.
+data open with a four-byte magic, `AmBk`, in a big-endian field order that
+three other formats in this game share.
+
+> **Since identified.** `AmBk` is the **AMOS memory-bank** magic, and the
+> big-endian field order is the Amiga's. Both were settled by the sequel,
+> [pc-mystictowers-doc](https://github.com/vs-sr-dev/pc-mystictowers-doc),
+> whose container holds 46 `AmBk` members and 10 `AmSp` sprite banks that
+> parse to completion. This paragraph and open questions
+> [3](docs/12-open-questions.md) and [4](docs/12-open-questions.md) are left
+> as they were written, with the resolution appended underneath each.
+
 
 ---
 
@@ -150,7 +159,7 @@ a big-endian field order that three other formats in this game share.
 | [09-sprites-and-the-run-list-codec.md](docs/09-sprites-and-the-run-list-codec.md) | 165 frames, two chains that close simultaneously, and a stride of 256 |
 | [10-screens-palettes-fonts.md](docs/10-screens-palettes-fonts.md) | Mode 13h proved four ways, eleven 6-bit palettes, four fonts |
 | [11-audio.md](docs/11-audio.md) | AdLib and Sound Blaster, eight VOC files, and an unidentified magic |
-| [12-open-questions.md](docs/12-open-questions.md) | Eleven of them, each with what was already tried and what it returned |
+| [12-open-questions.md](docs/12-open-questions.md) | Eleven of them, each with what was already tried and what it returned — **two since closed and one narrowed** by the sequel |
 | [13-prediction-scoring.md](docs/13-prediction-scoring.md) | 24 hits, 6 misses, 11 mixed, and two right answers reached by false arguments |
 | [14-tools.md](docs/14-tools.md) | What each tool measures, and what came back empty |
 | [15-leftovers.md](docs/15-leftovers.md) | The rest, and seven things worth doing next |
