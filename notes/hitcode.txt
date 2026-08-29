@@ -1,0 +1,56 @@
+member               size  cmp dx  cmp cx  mov cl  mov ah  jmp near  retf  covered
+024_HIT1.BIN          556      16       2      11      12        20     1    31.7%
+025_HIT10.BIN        1140      26       2      21      21        42     3    28.1%
+026_HIT2.BIN          818      20       2      22      19        33     1    32.6%
+027_HIT3.BIN          659      15       2      19      20        28     1    34.7%
+028_HIT4.BIN         1104      30       2      20      22        42     1    30.5%
+029_HIT5.BIN         1336      28       2      28      28        52     2    29.0%
+030_HIT6.BIN         1295      26       2      24      24        51     2    27.9%
+031_HIT7.BIN         1090      29       2      26      26        52     2    34.5%
+032_HIT8.BIN         1039      28       2      20      22        47     2    33.2%
+033_HIT9.BIN         1502      41       2      27      26        66     1    31.4%
+
+10 members, 10539 bytes total
+
+every member starts with the same three bytes and ends with retf:
+  024_HIT1.BIN       head 83 F9 02 75 58   tail 60 B1 05 B4 00 CB
+  025_HIT10.BIN      head 83 F9 02 74 03   tail 02 B1 00 EB 00 CB
+  026_HIT2.BIN       head 83 F9 02 75 46   tail 61 B1 05 B4 00 CB
+  027_HIT3.BIN       head 83 F9 02 75 31   tail 03 B4 00 EB 00 CB
+  028_HIT4.BIN       head 83 F9 02 75 4F   tail 05 B4 00 EB 00 CB
+  029_HIT5.BIN       head 83 F9 02 75 3D   tail 05 B4 00 EB 00 CB
+  030_HIT6.BIN       head 83 F9 02 75 61   tail 02 B1 00 EB 00 CB
+  031_HIT7.BIN       head 83 F9 02 75 6F   tail 05 B4 00 EB 00 CB
+  032_HIT8.BIN       head 83 F9 02 75 6A   tail 05 B4 00 EB 00 CB
+  033_HIT9.BIN       head 83 F9 02 74 03   tail 05 B4 00 EB 00 CB
+
+the dx values each blob compares against (its case labels):
+  024_HIT1.BIN        16 distinct, range 112..2643: [112, 215, 393, 483, 658, 666, 669, 685, 688, 845, 1288, 1803, 1895, 2004] ...
+  025_HIT10.BIN       26 distinct, range 18..2653: [18, 75, 80, 236, 360, 640, 647, 658, 686, 1217, 1235, 1380, 1383, 1385] ...
+  026_HIT2.BIN        20 distinct, range 106..2498: [106, 149, 291, 304, 404, 606, 992, 1147, 1265, 1417, 1600, 1708, 1724, 1986] ...
+  027_HIT3.BIN        15 distinct, range 476..2561: [476, 527, 670, 824, 953, 1014, 1599, 1603, 1920, 2527, 2531, 2544, 2547, 2553] ...
+  028_HIT4.BIN        28 distinct, range 215..2569: [215, 273, 783, 826, 862, 887, 1006, 1024, 1135, 1138, 1171, 1174, 1490, 1493] ...
+  029_HIT5.BIN        26 distinct, range 49..2648: [49, 285, 295, 300, 313, 407, 545, 665, 944, 967, 1284, 1446, 1551, 1711] ...
+  030_HIT6.BIN        26 distinct, range 133..2595: [133, 309, 311, 315, 546, 550, 651, 656, 678, 824, 938, 1024, 1030, 1177] ...
+  031_HIT7.BIN        29 distinct, range 18..2652: [18, 21, 24, 27, 40, 43, 47, 50, 366, 399, 431, 477, 593, 716] ...
+  032_HIT8.BIN        28 distinct, range 152..2601: [152, 240, 245, 248, 343, 495, 525, 533, 536, 542, 802, 1032, 1136, 1220] ...
+  033_HIT9.BIN        41 distinct, range 77..2723: [77, 98, 113, 373, 376, 379, 382, 385, 388, 391, 394, 574, 613, 619] ...
+
+values loaded into CL across all ten blobs (the return codes): [(0, 165), (1, 11), (2, 11), (3, 10), (4, 10), (5, 8), (7, 1), (9, 1), (11, 1)]
+
+dx values tested against the 70 x 50 = 3500-cell level grid
+  blob           level    values  < 3500    max  on blank tile  level blank%
+  024_HIT1.BIN   LEV1         16      16   2643             14         72.2%
+  025_HIT10.BIN  LEV10        26      26   2653             22         73.4%
+  026_HIT2.BIN   LEV2         20      20   2498             11         71.0%
+  027_HIT3.BIN   LEV3         15      15   2561             11         69.2%
+  028_HIT4.BIN   LEV4         28      28   2569             20         71.2%
+  029_HIT5.BIN   LEV5         26      26   2648             14         70.7%
+  030_HIT6.BIN   LEV6         26      26   2595             17         71.2%
+  031_HIT7.BIN   LEV7         29      29   2652             25         70.6%
+  032_HIT8.BIN   LEV8         28      28   2601             22         71.5%
+  033_HIT9.BIN   LEV9         41      41   2723             23         70.5%
+  total 255 distinct dx values, 255 of them below 3500 (100.0 %)
+  NOTE: the 'on blank tile' column is NOT evidence. Around 71 % of
+  every level is the blank tile anyway, so hitting it at that rate
+  is what chance predicts. The decisive column is '< 3500'.

@@ -1,0 +1,17 @@
+_work/
+extract/
+*.EXE
+*.BNK
+*.CFG
+*.HSC
+*.LSG
+*.PIF
+*.ICO
+*.DIZ
+*.diz
+*.zip
+*.png
+*.unp
+__pycache__/
+*.pyc
+prompt.txt

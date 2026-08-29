@@ -1,0 +1,26 @@
+member                           file   samples    rate  seconds  walk
+BALDRIC\002_BALDRIC.SFX         32472      3844    8000     0.48  MISMATCH
+INTRO\024_SC_2B.SAM             54641     54608    7042     7.75  exact
+INTRO\025_SC_2A.SAM             44621     44588    7518     5.93  exact
+INTRO\026_SC_3.SAM              47356     47323    7042     6.72  exact
+INTRO\027_SC_4.SAM              52487     52454    7042     7.45  exact
+INTRO\028_SC_5.SAM              57531     57498    7042     8.17  exact
+INTRO\029_SC_6A.SAM             40786     40753    7042     5.79  exact
+INTRO\030_SC_6B.SAM             38595     38562    7042     5.48  exact
+
+8 VOC members, 368489 bytes, 339630 samples, 47.76 seconds total
+distinct sample rates: 7042 Hz x6, 8000 Hz x1, 7518 Hz x1
+=== 024_SC_2B.SAM   54641 bytes
+    magic ok, data at 26, version 1.10, checksum 0x1129 valid
+    block type 1 at 26: 54610 bytes, divisor 114, rate 7042 Hz, codec 0 (8-bit unsigned PCM), 54608 samples
+    walk ends at 54641 of 54641 EXACT
+    54608 samples at 7042 Hz = 7.75 seconds
+    PCM byte range 0..255, mean 136.1, most common [(128, 3625), (136, 2852), (138, 2648)]
+    6957 of 54608 bytes within +/-2 of the 0x80 midpoint (12.7 % silence)
+=== 002_BALDRIC.SFX   32472 bytes
+    magic ok, data at 26, version 1.10, checksum 0x1129 valid
+    block type 1 at 26: 3846 bytes, divisor 131, rate 8000 Hz, codec 0 (8-bit unsigned PCM), 3844 samples
+    walk ends at 3877 of 32472 MISMATCH
+    3844 samples at 8000 Hz = 0.48 seconds
+    PCM byte range 62..193, mean 128.3, most common [(193, 239), (135, 237), (62, 225)]
+    349 of 3844 bytes within +/-2 of the 0x80 midpoint (9.1 % silence)

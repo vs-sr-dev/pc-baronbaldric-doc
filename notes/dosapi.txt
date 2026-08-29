@@ -1,0 +1,86 @@
+=== BALDRIC.EXE  4096 bytes
+    raw INT byte pairs: 21h x25  10h x1  13h x0  16h x4  33h x0
+    INT 21h functions reachable from a nearby mov ah/ax: 18 distinct
+        AH=25h  set interrupt vector             x6
+        AH=35h  get interrupt vector             x1
+        AH=3Ch  create file                      x1
+        AH=3Dh  open file                        x1
+        AH=3Eh  close file                       x1
+        AH=3Fh  read file                        x2
+        AH=40h  write file                       x3
+        AH=42h  seek                             x3
+        AH=44h  ioctl                            x1
+        AH=4Bh  EXEC (load and run a program)    x1
+        AH=4Ch  terminate                        x1
+        AH=4Dh  get child return code            x1
+    get system date            AH=2Ah: 0 sites   not found
+    get/set file date stamp    AH=57h: 0 sites   not found
+    set system date            AH=2Bh: 0 sites   not found
+    INT 10h functions: none
+    video modes requested via AX=00xxh: none
+    INT 13h (raw disk) sites: 0   <-- no disk-level check
+
+=== CONFIG.EXE  54560 bytes
+    raw INT byte pairs: 21h x35  10h x16  13h x1  16h x6  33h x7
+    INT 21h functions reachable from a nearby mov ah/ax: 20 distinct
+        AH=25h  set interrupt vector             x7
+        AH=2Ch  get system time                  x1
+        AH=35h  get interrupt vector             x2
+        AH=3Ch  create file                      x1
+        AH=3Dh  open file                        x1
+        AH=3Eh  close file                       x2
+        AH=3Fh  read file                        x3
+        AH=40h  write file                       x5
+        AH=42h  seek                             x7
+        AH=44h  ioctl                            x1
+        AH=4Ch  terminate                        x1
+        AH=57h  GET/SET FILE DATE STAMP          x1
+    get system date            AH=2Ah: 0 sites   not found
+    get/set file date stamp    AH=57h: 1 sites   PRESENT
+    set system date            AH=2Bh: 0 sites   not found
+    INT 10h functions: AH=00h x15, AH=01h x1, AH=1Ah x2, AH=FFh x1
+    video modes requested via AX=00xxh: 0x01 x1, 0x03 x12, 0xFF x2
+    INT 13h (raw disk) sites: 1   <-- worth a look
+
+=== INTRO.EXE  64928 bytes
+    raw INT byte pairs: 21h x35  10h x16  13h x2  16h x6  33h x1
+    INT 21h functions reachable from a nearby mov ah/ax: 21 distinct
+        AH=25h  set interrupt vector             x7
+        AH=2Ch  get system time                  x1
+        AH=35h  get interrupt vector             x2
+        AH=3Ch  create file                      x1
+        AH=3Dh  open file                        x1
+        AH=3Eh  close file                       x2
+        AH=3Fh  read file                        x3
+        AH=40h  write file                       x5
+        AH=42h  seek                             x7
+        AH=44h  ioctl                            x1
+        AH=4Ch  terminate                        x1
+    get system date            AH=2Ah: 0 sites   not found
+    get/set file date stamp    AH=57h: 0 sites   not found
+    set system date            AH=2Bh: 0 sites   not found
+    INT 10h functions: AH=00h x16, AH=01h x1, AH=0Fh x1, AH=1Ah x1, AH=FFh x1
+    video modes requested via AX=00xxh: 0x01 x2, 0x03 x12, 0xFF x2
+    INT 13h (raw disk) sites: 2   <-- worth a look
+
+=== _BALDRIC.EXE  104560 bytes
+    raw INT byte pairs: 21h x35  10h x20  13h x2  16h x6  33h x2
+    INT 21h functions reachable from a nearby mov ah/ax: 20 distinct
+        AH=25h  set interrupt vector             x7
+        AH=2Ch  get system time                  x1
+        AH=35h  get interrupt vector             x2
+        AH=3Ch  create file                      x1
+        AH=3Dh  open file                        x1
+        AH=3Eh  close file                       x2
+        AH=3Fh  read file                        x3
+        AH=40h  write file                       x5
+        AH=42h  seek                             x7
+        AH=44h  ioctl                            x1
+        AH=4Ch  terminate                        x1
+    get system date            AH=2Ah: 0 sites   not found
+    get/set file date stamp    AH=57h: 0 sites   not found
+    set system date            AH=2Bh: 0 sites   not found
+    INT 10h functions: AH=00h x15, AH=01h x1, AH=0Fh x2, AH=12h x4, AH=1Ah x1, AH=FFh x1
+    video modes requested via AX=00xxh: 0x01 x1, 0x03 x12, 0xFF x2
+    INT 13h (raw disk) sites: 2   <-- worth a look
+

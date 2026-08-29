@@ -1,0 +1,61 @@
+=== BALDRIC.EXE
+000000A0  8Baron Baldric - "A Grave Adventure"  (ver 1.0  Nov 1992)
+000000DA  CONFIG.EXE  <-- pascal string[]
+0000011F  INTRO.EXE  <-- pascal string[]
+00000129  _BALDRIC.EXE  <-- pascal string[]
+00000B09  Portions Copyright (c) 1983,90 Borland3
+
+=== CONFIG.EXE
+00001FF8  [ESC] Exit#Center the joystick and press fire.%                                     
+0000204D            &Move stick to top left and press fire.(Move to bottom right and press fire.    %-- Joystick calibration failed! --   U
+00002427  baldric.cfgU
+00002534  baldric.cfgU
+00004231  Manaccom Pty Ltd)9 Camford St, Milton 4064, QLD AUSTRALIA.U
+00004EFC  - press any key to continue - U
+0000527A          CTV-Link        (c) Copyright    .  Tony Ball    .  Robert Crane    
+000079D8  .bnkU
+00007AC1  baldric.cfgU
+00007EFF     SOLUTION   3  Try deleting the file BALDRIC.CFG in the         3  BARON directory and re-running the game.         2  On the config screen, select the appropriate    
+00007FA9                   2  sound option and press ENTER.                   6
+0000C3C4  Portions Copyright (c) 1983,92 BorlandU
+
+=== INTRO.EXE
+0000567D  - press any key to continue - U
+000059FB          CTV-Link        (c) Copyright    .  Tony Ball    .  Robert Crane    
+00008128  .bnkU
+00008171  baldric.cfgU
+000085AF     SOLUTION   3  Try deleting the file BALDRIC.CFG in the         3  BARON directory and re-running the game.         2  On the config screen, select the appropriate    
+00008659                   2  sound option and press ENTER.                   6
+0000A6B1  Manaccom Pty Ltd)9 Camford St, Milton 4064, QLD AUSTRALIA.U
+0000E7C4  Portions Copyright (c) 1983,92 BorlandU
+
+=== _BALDRIC.EXE
+000033B9  baldric.sfx  <-- pascal string[]
+000034F9  baldric.hscU
+00003560  Baldric.spr  <-- pascal string[]
+00003656  DEMO2.RUN  <-- pascal string[]
+00007CA2  baldric.hscU
+00008022  baldric.key  <-- pascal string[]
+0000A17E  baldric.pal  <-- pascal string[]
+0000A87D  baldric.opr  <-- pascal string[]
+0000A891  Baldric.opr  <-- pascal string[]
+0000A89D  baldric.keyU
+0000AB5E  Baldric.chr  <-- pascal string[]
+0000AB6A  Baldricb.chrU
+0000ABB9  baldric.ins  <-- pascal string[]
+0000B752  BALDRIC  <-- pascal string[]
+0000B75A  baldric.hscU
+0000B8B6  Baldric.spr  <-- pascal string[]
+0000C61D  baldric.lsg  <-- pascal string[]
+0000CA13  baldric.lsg  <-- pascal string[]
+0000CA2F  Level -  <-- pascal string[]
+0000CF54  baldric.pal  <-- pascal string[]
+0000E9D1  Manaccom Pty Ltd)9 Camford St, Milton 4064, QLD AUSTRALIA.U
+0001023F  - press any key to continue - U
+000105BD          CTV-Link        (c) Copyright    .  Tony Ball    .  Robert Crane    
+000122F1  baldric.cfgU
+0001272F     SOLUTION   3  Try deleting the file BALDRIC.CFG in the         3  BARON directory and re-running the game.         2  On the config screen, select the appropriate    
+000127D9                   2  sound option and press ENTER.                   6
+00014692  .bnkU
+000181A4  Portions Copyright (c) 1983,92 BorlandU
+

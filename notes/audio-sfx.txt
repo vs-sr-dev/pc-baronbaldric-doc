@@ -1,0 +1,19 @@
+=== 002_BALDRIC.SFX   32472 bytes
+    magic ok, data at 26, version 1.10, checksum 0x1129 valid
+    block type 1 at 26: 3846 bytes, divisor 131, rate 8000 Hz, codec 0 (8-bit unsigned PCM), 3844 samples
+    walk ends at 3877 of 32472 MISMATCH
+    3844 samples at 8000 Hz = 0.48 seconds
+    PCM byte range 62..193, mean 128.3, most common [(193, 239), (135, 237), (62, 225)]
+    349 of 3844 bytes within +/-2 of the 0x80 midpoint (9.1 % silence)
+    NOT one VOC: 12 complete VOC files concatenated, covering 32472 of 32472 bytes EXACT
+      sub-VOC 2 at 3877, 1931 bytes
+      sub-VOC 3 at 5808, 672 bytes
+      sub-VOC 4 at 6480, 672 bytes
+      sub-VOC 5 at 7152, 672 bytes
+      sub-VOC 6 at 7824, 2595 bytes
+      sub-VOC 7 at 10419, 2595 bytes
+      sub-VOC 8 at 13014, 3877 bytes
+      sub-VOC 9 at 16891, 8364 bytes
+      sub-VOC 10 at 25255, 1526 bytes
+      sub-VOC 11 at 26781, 1812 bytes
+      sub-VOC 12 at 28593, 3879 bytes

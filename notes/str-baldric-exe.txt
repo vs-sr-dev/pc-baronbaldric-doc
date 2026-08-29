@@ -1,0 +1,52 @@
+000000A0  8Baron Baldric - "A Grave Adventure"  (ver 1.0  Nov 1992)
+000000DA  CONFIG.EXE  <-- pascal string[]
+000000E5  8Do you wish to continue running the game?  (Y)es or (N)o
+0000011F  INTRO.EXE  <-- pascal string[]
+00000129  _BALDRIC.EXE  <-- pascal string[]
+000001B4  <Yt
+00000205  <Yt
+000003C4  w':
+000003DC  :.S
+00000463  :6O
+000005CC  JJ&
+000005E6  t4<
+000005EA  t0<
+000005EE  tDI<  <-- pascal string[]
+000005F3  t'<
+000005F7  t#<
+000005FB  t7<
+000005FF  tF<
+00000603  tO< r
+0000063B  < r
+00000679  &)M
+000006AC  SQR
+000006B7  t*<
+000006BB  t-<
+000006BF  t3<
+00000701  ZY[
+00000707  :6O
+00000748  t!<
+0000074C  t,<
+00000750  t5<
+00000754  t9G
+000007D3  tcQRW
+00000835  _ZY
+00000839  VWU
+00000840  ]_^
+00000873  <Or
+00000888  <~r
+000009BD  X[YZ^_]
+00000AD0  0<:r  <-- pascal string[]
+00000AE1  !#$456789:;<=>?uRuntime error 
+00000B00   at 
+00000B09  Portions Copyright (c) 1983,90 Borland3
+00000B4A  &;U
+00000B57  &;U
+00000B5F  &;E
+00000BB4  <Ov
+00000CC5  !rO
+00000F42  CAF
+00000F9F  <ar
+00000FA3  <zw
+
+# _work/baron-baldric/BALDRIC.EXE: 50 runs printed, min length 3, high bytes rejected, 5 length-prefixed

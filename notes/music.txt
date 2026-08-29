@@ -1,0 +1,88 @@
+members whose first four bytes are 'AmBk': 11
+
+member                size     w1     w2     w3  w4=len  12+len  name      events
+014_DT0                680     11      1      0     668     680  'Work    ' 330
+015_DT1                680     11      1      0     668     680  'Work    ' 330
+016_DT2                680     11      1      0     668     680  'Work    ' 330
+017_DT3                680     11      1      0     668     680  'Work    ' 330
+018_DT4                680     11      1      0     668     680  'Work    ' 330
+019_DT5                680     11      1      0     668     680  'Work    ' 330
+020_DT6                680     11      1      0     668     680  'Work    ' 330
+021_DT7                680     11      1      0     668     680  'Work    ' 330
+022_DT8                680     11      1      0     668     680  'Work    ' 330
+023_DT9                680     11      1      0     668     680  'Work    ' 330
+045_MUSIC.DTA         9000      8      0      0    8988    9000  'Work    ' 4490
+
+the fourth header word equals (member length - 12) for 11 of 11 members
+
+014_DT0            events   330  byte A range 0..255 (13 distinct)  byte B range 0..255 (85 distinct)
+015_DT1            events   330  byte A range 0..255 (13 distinct)  byte B range 0..255 (77 distinct)
+016_DT2            events   330  byte A range 0..255 (12 distinct)  byte B range 0..255 (44 distinct)
+017_DT3            events   330  byte A range 0..255 (13 distinct)  byte B range 0..255 (87 distinct)
+018_DT4            events   330  byte A range 0..255 (13 distinct)  byte B range 0..255 (93 distinct)
+019_DT5            events   330  byte A range 0..255 (14 distinct)  byte B range 0..255 (99 distinct)
+020_DT6            events   330  byte A range 0..255 (13 distinct)  byte B range 0..255 (106 distinct)
+021_DT7            events   330  byte A range 0..255 (12 distinct)  byte B range 0..255 (82 distinct)
+022_DT8            events   330  byte A range 0..255 (14 distinct)  byte B range 0..255 (130 distinct)
+023_DT9            events   330  byte A range 0..255 (14 distinct)  byte B range 0..255 (117 distinct)
+045_MUSIC.DTA      events  4490  byte A range 0..5 (6 distinct)  byte B range 0..46 (31 distinct)
+
+byte-A histogram of MUSIC.DTA (the long one):
+    0  x2638
+    1  x141
+    2  x152
+    3  x652
+    4  x803
+    5  x104
+
+byte-B histogram of MUSIC.DTA, top 20:
+    0 (0x00)  x2638
+   32 (0x20)  x378
+   34 (0x22)  x128
+   41 (0x29)  x117
+   37 (0x25)  x113
+   29 (0x1D)  x103
+   25 (0x19)  x98
+   39 (0x27)  x97
+   36 (0x24)  x95
+   27 (0x1B)  x85
+   30 (0x1E)  x84
+   44 (0x2C)  x70
+   42 (0x2A)  x65
+   24 (0x18)  x56
+   22 (0x16)  x44
+   20 (0x14)  x42
+   43 (0x2B)  x37
+   46 (0x2E)  x34
+   31 (0x1F)  x32
+   28 (0x1C)  x28
+
+byte-A histogram across DT0..DT9:
+    0  x1947
+    1  x153
+    2  x224
+    3  x186
+    4  x64
+    5  x86
+    6  x84
+    7  x98
+    8  x98
+    9  x108
+   10  x78
+   11  x44
+   12  x10
+  255  x120
+
+049_BALDRIC.INS: 77 bytes
+  77 / 11 = 7 remainder 0   <-- exact
+  77 / 13 = 5 remainder 12
+  77 / 7 = 11 remainder 0   <-- exact
+  77 / 16 = 4 remainder 13
+  as 7 records of 11 bytes (the OPL2 instrument size):
+    0  22 0B 95 4C 00 02 00 D4 DD 00 00
+    1  00 00 82 E0 02 00 00 E6 E0 01 0C
+    2  D5 15 73 AF 00 D5 40 83 9F 00 0E
+    3  05 11 F2 1F 00 05 08 F5 88 00 00
+    4  00 00 B3 3F 00 08 00 AF F5 00 01
+    5  0D C0 F4 47 02 05 00 FF 06 00 00
+    6  13 47 F0 F0 02 10 80 F0 F0 00 08

@@ -1,0 +1,65 @@
+=== BALDRIC.EXE
+# _work/baron-baldric/BALDRIC.EXE: bytes 0x80-0xFF embedded in ASCII text (>=3 letters each side)
+#   none -- no accented or high-ASCII character appears inside any text run
+=== CONFIG.EXE
+# _work/baron-baldric/CONFIG.EXE: bytes 0x80-0xFF embedded in ASCII text (>=3 letters each side)
+#   0xB3  3
+#   0xB4  1
+#   0xC3  1
+#   0xDB  5
+#   0xDF  1
+    000065FB  [C4][D9][B3]        b[DB]           
+    00007CC9              [DF]    [DB][DB]     
+    00007CF9  [DF]          b[DB]           
+    00008A1C     [1E][DC]       [B3]    R A M  
+    00008A52  [C2][C2][C2][C2][D9]      b[DB]           
+    00009C54  [1E][DB]          [B4]  CPU  [C3]   
+    00009C5C      [B4]  CPU  [C3]          b
+    00009C68  [C3]          b[DB]          [C0]
+    0000AB58    [1E][DC]        [B3]     V G A 
+    0000AB67     V G A    [B3]     [1E][DB]    
+    0000AB8D  [C4][C4][C4][C4][C4][D9]     b[DB]         [C0][C1]
+=== INTRO.EXE
+# _work/baron-baldric/INTRO.EXE: bytes 0x80-0xFF embedded in ASCII text (>=3 letters each side)
+#   0xB3  3
+#   0xB4  1
+#   0xC3  1
+#   0xDB  5
+#   0xDF  1
+    00006D4B  [C4][D9][B3]        b[DB]           
+    00008379              [DF]    [DB][DB]     
+    000083A9  [DF]          b[DB]           
+    0000AE1C     [1E][DC]       [B3]    R A M  
+    0000AE52  [C2][C2][C2][C2][D9]      b[DB]           
+    0000C054  [1E][DB]          [B4]  CPU  [C3]   
+    0000C05C      [B4]  CPU  [C3]          b
+    0000C068  [C3]          b[DB]          [C0]
+    0000CF58    [1E][DC]        [B3]     V G A 
+    0000CF67     V G A    [B3]     [1E][DB]    
+    0000CF8D  [C4][C4][C4][C4][C4][D9]     b[DB]         [C0][C1]
+=== _BALDRIC.EXE
+# _work/baron-baldric/_BALDRIC.EXE: bytes 0x80-0xFF embedded in ASCII text (>=3 letters each side)
+#   0xB3  3
+#   0xB4  1
+#   0xC3  1
+#   0xDB  5
+#   0xDF  1
+    000124F9              [DF]    [DB][DB]     
+    00012529  [DF]          b[DB]           
+    0001327B  [C4][D9][B3]        b[DB]           
+    000147FC     [1E][DC]       [B3]    R A M  
+    00014832  [C2][C2][C2][C2][D9]      b[DB]           
+    00015A34  [1E][DB]          [B4]  CPU  [C3]   
+    00015A3C      [B4]  CPU  [C3]          b
+    00015A48  [C3]          b[DB]          [C0]
+    00016938    [1E][DC]        [B3]     V G A 
+    00016947     V G A    [B3]     [1E][DB]    
+    0001696D  [C4][C4][C4][C4][C4][D9]     b[DB]         [C0][C1]
+
+=== container members with the most text
+--- _work/x/BALDRIC/007_BALDRIC.MAP
+# _work/x/BALDRIC/007_BALDRIC.MAP: bytes 0x80-0xFF embedded in ASCII text (>=3 letters each side)
+#   none -- no accented or high-ASCII character appears inside any text run
+--- _work/x/BALDRIC/005_BALDRIC.HSC
+# _work/x/BALDRIC/005_BALDRIC.HSC: bytes 0x80-0xFF embedded in ASCII text (>=3 letters each side)
+#   none -- no accented or high-ASCII character appears inside any text run

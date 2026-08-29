@@ -1,0 +1,61 @@
+=== _work/baron-baldric/BALDRIC.ICO
+file size                766
+ICONDIR reserved=0 type=1 count=1
+  entry 0: 32 x 32, 16 colours, planes 0, bpp 0, 744 bytes at 22
+    BITMAPINFOHEADER size=40 w=32 h=64 (mask doubles it) planes=1 bpp=4 compression=0 image=640
+    palette 16 entries at 62
+       0  #000000  a=0
+       1  #800000  a=0
+       2  #008000  a=0
+       3  #808000  a=0
+       4  #000080  a=0
+       5  #800080  a=0
+       6  #008080  a=0
+       7  #808080  a=0
+       8  #C0C0C0  a=0
+       9  #FF0000  a=0
+      10  #00FF00  a=0
+      11  #FFFF00  a=0
+      12  #0000FF  a=0
+      13  #FF00FF  a=0
+      14  #00FFFF  a=0
+      15  #FFFFFF  a=0
+    XOR mask 512 bytes at 126 (16 bytes/row x 32 rows)
+    AND mask 128 bytes at 638 (4 bytes/row x 32 rows)
+    6 + 16 + 40 + 64 + 512 + 128 = 766
+    distinct palette indices used in XOR mask: 7 -> [0, 2, 3, 7, 9, 11, 15]
+    AND mask: 710 of 1024 pixels opaque
+
+    XOR mask as ASCII art (bottom-up rows reversed):
+      |FF0                0FF00FF0     |
+      |FF00              00FF00FF0     |
+      |00FF0            0FF00FF00      |
+      |00FF000000      00FF00FF0       |
+      |FF00BFBFBF0    0BF33FF00        |
+      |FF00FBFBFB000000FB33FF00        |
+      |00BFBFBFBF33BF33BFBF33BF0       |
+      | 0FBFBFBFB33FB33FBFB33FB0       |
+      |  00BFBFBFBFBFBFBF33BFBF0       |
+      |   0FBFBFBFBFBFBFB33FBFB0 000000|
+      |   0BF3333BFBFBFBFBFBF2200BFBF99|
+      |   0FB3333FBFBFBFBFBFB2200FBFB99|
+      |   033BBBB33BFBFBFBF3333BFBFBFBF|
+      |   033BBBB33FBFBFBFB3333FBFBFBFB|
+      |   0BF3333BFBFBFBFBFBFBFBFBFBFBF|
+      |   0FB3333FBFBFBFBFBFBFBFBFBFBF0|
+      |   0BF333333BFBFBF77BF333300000 |
+      |   0FB333333FBFBFB33FB333300    |
+      |   0BFBFBF33BFBFBFBF77BF 3BF0   |
+      |   0FBFBFB33FBFBFBFB33FB33FB0   |
+      |    00BF33BF33BFBFBFBFBFBFBFB0  |
+      |     0FB33FB33FBFBFBFBFBFBFBF0  |
+      |      0033BFBF33BFBFBFBFBF3330  |
+      |     00033FBFB33FBFBFBFBFB330   |
+      |    0222BF33BF33BFBFBFBF3330    |
+      |    0222FB33FB33FBFBFBFB330     |
+      |    0222BFBF33033333333330      |
+      |    0222FBFB3300333333330       |
+      |     02222BFBF0 00000000        |
+      |      0222FBFB0                 |
+      |       02222220                 |
+      |        0222220                 |

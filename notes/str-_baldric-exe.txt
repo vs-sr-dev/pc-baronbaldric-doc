@@ -1,0 +1,346 @@
+00003390  'More memory is needed to run this game.
+000033B9  baldric.sfx  <-- pascal string[]
+000034F9  baldric.hscU
+00003560  Baldric.spr  <-- pascal string[]
+0000356C  bfont2.fnt  <-- pascal string[]
+00003656  DEMO2.RUN  <-- pascal string[]
+00003D5C  x1~=1
+00003DDD  z1~=1
+000048FE  >`12~$
+00004905  >81't
+0000494C  >81'u
+00004978  >81<u
+00004A09  >81'u
+00004A2D  >81<u
+00004B10  >81'u
+00004C99  >81<t
+0000518E  <au01
+00005B1A  >81'u
+00005FE7  >81<u
+00006031  >81't
+00006038  >81<u
+0000607F  >81't
+00006086  >81<u
+0000614A  >81'u
+000061AF  >81'u
+000061E4  >81't
+000061EB  >81<u
+00006287  >21.u
+000063C8  >21,u
+000064B7  >214u
+000065BA  >214t
+000065C1  >21,u
+00006635  >21Xu
+0000665F  >21Xu
+00006766  >81<u
+00006788  >81'u
+000067F6  >H1lu
+00006819  >H1nu
+0000683C  >H1hu
+0000685F  >H1ju
+000069ED  >21ru
+00006DB9  >h2X|
+00006DC0  >p2X|
+00006E83  >h2X|
+00006E8A  >p2X|
+00006F51  >h2X|
+00006F58  >p2X|
+0000703D  >h2X|
+00007044  >p2X|
+00007567  >h2X|
+0000756E  >p2X|
+00007631  >h2X|
+00007638  >p2X|
+000076FF  >h2X|
+00007706  >p2X|
+000077EB  >h2X|
+000077F2  >p2X|
+00007CA2  baldric.hscU
+00007EE4  .1<Pt
+00008018  graph.int  <-- pascal string[]
+00008022  baldric.key  <-- pascal string[]
+000082D7  >.11u
+000082E7  >.12u
+000082F8  >.13u
+00008309  >.14u
+0000831A  >.1=u
+00008333  >.1-u
+00008584  >21!u5
+000085C0  >21&u5
+000085FC  >21,u
+00008620  >21.u
+0000863F  >214u
+00008652  >21;u)
+00008682  >21?u
+00008698  >21Dt
+0000869F  >21Lu
+000086BE  >21Ft
+000086C5  >21Mu,
+000086F8  >21Q~#
+000086FF  >21V}
+00008722  >21Xu
+0000873E  >21ru
+000088E6  >81't
+000088ED  >81<uC
+0000891E  >81<u
+00008B7A  >21Xt
+00008F72  >\2Lu@
+00008FB9  >p2Lu@
+00009214  >\2Yu/
+000094F1  >81't
+00009C4A  >N1<~
+00009CB3  >N1<}01
+0000A17E  baldric.pal  <-- pascal string[]
+0000A1A2  .binU
+0000A87D  baldric.opr  <-- pascal string[]
+0000A891  Baldric.opr  <-- pascal string[]
+0000A89D  baldric.keyU
+0000AADE  .mapU
+0000AB5E  Baldric.chr  <-- pascal string[]
+0000AB6A  Baldricb.chrU
+0000ABA5  Baldy.ico  <-- pascal string[]
+0000ABAF  Music.dta  <-- pascal string[]
+0000ABB9  baldric.ins  <-- pascal string[]
+0000B346  >81'u$
+0000B752  BALDRIC  <-- pascal string[]
+0000B75A  baldric.hscU
+0000B8AB  reward.ico  <-- pascal string[]
+0000B8B6  Baldric.spr  <-- pascal string[]
+0000B8C2  Baldy.icoU
+0000B9DF  >^2<u
+0000BD7E  >^2>u
+0000BE33  >^2:u
+0000C578  bye.palU
+0000C61D  baldric.lsg  <-- pascal string[]
+0000CA13  baldric.lsg  <-- pascal string[]
+0000CA2F  Level -  <-- pascal string[]
+0000CF54  baldric.pal  <-- pascal string[]
+0000D44E           <-- pascal string[]
+0000D45A     I                                                                         
+0000D4B0           2                                                  
+0000D4EE               
+0000D4FD               
+0000D517     I          
+0000D557               
+0000D569     D                                                                    
+0000D5F5            <-- pascal string[]
+0000D5FE     PROBLEM      <-- pascal string[]
+0000D60F  !A system malfunction has occured!
+0000D632               <-- pascal string[]
+0000D652  /This is due to an unforeseen programming error.
+0000D683                               3
+0000D6D5     SOLUTION   /We apologize for the problem and hope that you (will help by writting down the following
+0000D73D     3  message and sending it to us so that we will not 
+0000D775                      <-- pascal string[]
+0000D788      3  make the same mistake again.                     
+0000D7C1          <-- pascal string[]
+0000D7C8                           <-- pascal string[]
+0000D7E0         <-- pascal string[]
+0000D7E9     MESSAGE    3                                                   
+0000D82C     ADDRESS    K                       
+0000E658  Invalid DOS function code  <-- pascal string[]
+0000E672  File not found  <-- pascal string[]
+0000E681  Path not found  <-- pascal string[]
+0000E690  Too many open files  <-- pascal string[]
+0000E6A4  File access denied  <-- pascal string[]
+0000E6B7  Invalid file handle  <-- pascal string[]
+0000E6CB  Not enough memory  <-- pascal string[]
+0000E6DD  Invalid file access code  <-- pascal string[]
+0000E6F6  Invalid drive number  <-- pascal string[]
+0000E70B  Cannot remove current directory  <-- pascal string[]
+0000E72B  Cannot rename across drives  <-- pascal string[]
+0000E747  Disk read error  <-- pascal string[]
+0000E757  Disk write error  <-- pascal string[]
+0000E768  File not assigned  <-- pascal string[]
+0000E77A  File not open  <-- pascal string[]
+0000E788  File not open for input  <-- pascal string[]
+0000E7A0  File not open for output  <-- pascal string[]
+0000E7B9  Invalid numeric format  <-- pascal string[]
+0000E7D0  Disk is write-protected  <-- pascal string[]
+0000E7E8  Unknown unit  <-- pascal string[]
+0000E7F5  Drive not ready  <-- pascal string[]
+0000E805  Unknown command  <-- pascal string[]
+0000E815  CRC error in data"Bad Drive request structure length
+0000E84A  Disk seek error  <-- pascal string[]
+0000E85A  Unknown media type  <-- pascal string[]
+0000E86D  Sector not found  <-- pascal string[]
+0000E87E  Printer out of Paper  <-- pascal string[]
+0000E893  Device write fault  <-- pascal string[]
+0000E8A6  Device read fault  <-- pascal string[]
+0000E8B8  Hardware failure  <-- pascal string[]
+0000E8C9  Division by zero  <-- pascal string[]
+0000E8DA  Range check error  <-- pascal string[]
+0000E8EC  Stack overflow error  <-- pascal string[]
+0000E901  Heap overflow error  <-- pascal string[]
+0000E915  Invalid pointer operation  <-- pascal string[]
+0000E92F  Floating point overflow  <-- pascal string[]
+0000E947  Floating point underflow Invalid floating point operation
+0000E981  Overlay manager not installed  <-- pascal string[]
+0000E99F  Overlay file read error  <-- pascal string[]
+0000E9B7  Unknown Error code  <-- pascal string[]
+0000E9CA    at    <-- pascal string[]
+0000E9D1  Manaccom Pty Ltd)9 Camford St, Milton 4064, QLD AUSTRALIA.U
+0000FC25  F< rB<zw>
+0000FE8E  $tY^_
+0000FF5F  #Not enough memory available to run.I
+0000FFCD  &                Sound Blaster Failure!E A problem has been encounted initializing your Sound Blaster device.B This may be due to a conflict in hardware such as a CD ROM drive.= Try running this program again, and if the problem persists,2 disable any hardware devices that you don't need.$ We apologise for any inconvenience.9There seems to be a DMA conflict with your Sound Blaster.8This may be caused by another piece of hardware with the:same address space as the Sound Blaster. eg. CD ROM drive.1Check your Sound Blaster manual for more details.;Because of this problem, the following program may not have
+00010230  sound effects.  <-- pascal string[]
+0001023F  - press any key to continue - U
+00010587                                                
+000105BD          CTV-Link        (c) Copyright    .  Tony Ball    .  Robert Crane    
+00010967  PSQRWVU
+000109A0  ]^_ZY[X
+00010A7D  PSQRWVU
+00010AA8   ]^_ZY[X
+00010CD1  abcdefg
+00010CDB  PSQRWVU
+00010D0E  ]^_ZY[X
+00010F7C  PSQRVW
+00010FBC  _^ZY[X
+00011060  PSQRVW
+0001110A  _^ZY[X
+000113A2  Out of icon memoryU
+00011664  Not enough memory available.U
+000117CD  }g&k}
+00011AB0  'Not enough memory to allocate variablesU
+00011FA3  Fatal Error: U
+0001212D  digit.fntU
+000122F1  baldric.cfgU
+0001244E  b                                                                                       
+000124B2       2                                                  
+000124EC               
+00012500           
+0001250B                 
+0001251E            b
+0001252A                 
+0001253B               
+0001257A                 
+0001258B  r                                                                                                                  
+00012612         3
+0001264E            <-- pascal string[]
+00012657     PROBLEM    3  Your configuration file is invalid.  This may    
+000126A8  3  be due to a change in sound cards.               
+000126DD                               3
+0001272F     SOLUTION   3  Try deleting the file BALDRIC.CFG in the         3  BARON directory and re-running the game.         2  On the config screen, select the appropriate    
+000127D9                   2  sound option and press ENTER.                   6
+00012851     b                                                                                                  (                                        U
+000131A0  b                                                                                      
+00013204       2                                                  
+0001323E              
+0001324C   I/O 
+00013253          
+0001325D              
+00013272          b
+0001327C              
+00013291           
+000132CC              
+000132E2                                                                                                                r                                                                                                                  
+000133D7         3
+00013413            <-- pascal string[]
+0001341C     PROBLEM      <-- pascal string[]
+0001342D  .A problem has been encounted with disk access.
+0001346F  -Either a file is corrupt or is missing.      
+000134A3                               3
+000134F5     SOLUTION     <-- pascal string[]
+00013505   -Try running the program again.               * If the problem persists, re-install the  
+00013566  3    software.                                      
+0001359B                   <-- pascal string[]
+000135AB          <-- pascal string[]
+000135B2    0 If the problem STILL persists, exchange the    /  product for a new copy through your dealer.  
+00013616                     <-- pascal string[]
+00013628                            6                                                      
+0001367F                        5                                                     b                                                                                                  C                                                                   U
+00014692  .bnkU
+00014757  b                                                                                 
+000147BB       2                                                  
+000147F5         
+000147FD      R A M    
+0001480C        
+00014814         
+0001482B        b
+00014833                                
+00014883                   r                                                                                                                  
+0001491B         3
+00014957            <-- pascal string[]
+00014960     PROBLEM      <-- pascal string[]
+00014971  ,There is not enough free memory available to
+000149B4  run this program. 
+000149E7                               3
+00014A39      STATS     /Free:         You need:         Must find:     
+00014A78     SOLUTION   /Try releasing some memory resident programs or *boot with a DOS disk to gain extra memory.
+00014AEA      SWITCH      <-- pascal string[]
+00014AF9  Type   <-- pascal string[]
+00014B04  to disable this check.          <-- pascal string[]
+00014B23  WARNING: "This may cause unexpected results.
+00014B56  V                                                                                      U
+0001567F  REMEMBER: Change memory size!U
+0001596D  b                                                                                    
+000159CB       
+000159D1       2                                                  
+00015A0B            
+00015A16    286  
+00015A1E            
+00015A2A            
+00015A35    CPU  
+00015A3D            b
+00015A49            
+00015A5C             
+00015A99                   r                                                                                                                  
+00015B31         3
+00015B6D            <-- pascal string[]
+00015B76     PROBLEM      <-- pascal string[]
+00015B87  ,This program only runs on an AT computer.   
+00015BC9  -This means you must have a 286 CPU or better.
+00015BFD                               3
+00015C4F     SOLUTION   /Buy an AT computer or find one to run the      +game on.                                   
+00015CC1      SWITCH      <-- pascal string[]
+00015CD0  Type   <-- pascal string[]
+00015CDB  to disable this check.          <-- pascal string[]
+00015CFA  WARNING: &ONLY use this option if you HAVE an   3           AT computer and this program does not   
+00015D5F          <-- pascal string[]
+00015D66                         3           recognise it.                           b                                                                                                  D                                                                    U
+00016892  b                                                                                  
+000168F6       2                                                  
+00016930          
+00016939       V G A    
+00016948       
+0001694F          
+00016959       
+00016967       b
+0001696E           
+0001697E                
+000169BE                   r                                                                                                                  
+00016A56         3
+00016A92            <-- pascal string[]
+00016A9B     PROBLEM      <-- pascal string[]
+00016AAC  ,This program only runs on a computer with a 
+00016AEF  VGA card (256K) or better.  <-- pascal string[]
+00016B22                               3
+00016B74     SOLUTION   /Buy a VGA card or find a computer with a VGA   +card installed.                            
+00016BE6      SWITCH      <-- pascal string[]
+00016BF5  Type   <-- pascal string[]
+00016C00  to disable this check.          <-- pascal string[]
+00016C1F  WARNING: &ONLY use this option if you HAVE a VGA3           card and this program does not          
+00016C84          <-- pascal string[]
+00016C8B                         3           recognise it.                           b                                                                                                  D                                                                    U
+00017D00  tO< r
+00017ECE  tcQRW
+0001803A  X[YZ^_]
+0001817C  !#$456789:;<=>?uRuntime error 
+000181A4  Portions Copyright (c) 1983,92 BorlandU
+000182B1  t_&;U
+000182CC  t3SQ&
+0001868B  _ZYX&
+000190ED  WVQUSP
+00019425  NGItL&
+0001942C  =$tH&
+000195A2  ![YRP
+000196B6  ,)%,)%,)%
+000196C2  ,'$,)%,*',*',)%
+000196DA  ,'$-)$.*%
+000196E6  .*%,*%*'$,)%.*'
+00019740  ?@AB%
+00019763  LAZSUX!  <-- pascal string[]
+000197BC  0123456789ABCDEF
+
+# _work/baron-baldric/_BALDRIC.EXE: 344 runs printed, min length 5, high bytes rejected, 94 length-prefixed

@@ -1,0 +1,128 @@
+=== BALDRIC.EXE  4096 bytes
+    mov dx,imm16 + in/out sites: 4   (the reliable signal)
+    E4/E5/E6/E7 opcode bytes:    21   (mostly noise on an image this size -- see the docstring)
+    AdLib / OPL2                           strong   0  weak    0   <-- no reliable hit
+    Sound Blaster                          strong   0  weak    0   <-- no reliable hit
+    DMA controller                         strong   0  weak    1   <-- no reliable hit
+    PC speaker / PIT                       strong   0  weak    7   <-- no reliable hit
+    VGA DAC                                strong   0  weak    0   <-- no reliable hit
+    VGA sequencer / GC (planar, Mode X)    strong   0  weak    0   <-- no reliable hit
+    VGA status / retrace                   strong   0  weak    0   <-- no reliable hit
+    EGA-only                               strong   0  weak    0   <-- no reliable hit
+    Game port                              strong   0  weak    0   <-- no reliable hit
+    Keyboard                               strong   0  weak    0   <-- no reliable hit
+    PIC                                    strong   0  weak    0   <-- no reliable hit
+    reliable hits on ports not in any group: 4
+        0x00F1 x1
+        0xD7B1 x1
+        0xD7B2 x1
+        0xD7B3 x1
+
+=== CONFIG.EXE  54560 bytes
+    mov dx,imm16 + in/out sites: 24   (the reliable signal)
+    E4/E5/E6/E7 opcode bytes:    295   (mostly noise on an image this size -- see the docstring)
+    AdLib / OPL2                           strong   4  weak    0
+        0x388  register select          x4
+    Sound Blaster                          strong   4  weak    0
+        0x226  DSP reset (base 220)     x2
+        0x22A  DSP read                 x2
+    DMA controller                         strong   1  weak   58
+        0x001  ch0 count                x1
+    PC speaker / PIT                       strong   0  weak   17   <-- no reliable hit
+    VGA DAC                                strong   4  weak    0
+        0x3C8  pel write index          x1
+        0x3C9  pel data                 x3
+    VGA sequencer / GC (planar, Mode X)    strong   0  weak    0   <-- no reliable hit
+    VGA status / retrace                   strong   2  weak    0
+        0x3DA  input status 1           x2
+    EGA-only                               strong   0  weak    0   <-- no reliable hit
+    Game port                              strong   1  weak    0
+        0x201  joystick                 x1
+    Keyboard                               strong   1  weak    1
+        0x064  status                   x1
+    PIC                                    strong   0  weak    7   <-- no reliable hit
+    reliable hits on ports not in any group: 7
+        0xB100 x1
+        0x0E23 x1
+        0x0B51 x1
+        0xD7B1 x1
+        0xD7B2 x1
+        0xD7B3 x1
+        0x0065 x1
+
+=== INTRO.EXE  64928 bytes
+    mov dx,imm16 + in/out sites: 32   (the reliable signal)
+    E4/E5/E6/E7 opcode bytes:    413   (mostly noise on an image this size -- see the docstring)
+    AdLib / OPL2                           strong   2  weak    0
+        0x388  register select          x2
+    Sound Blaster                          strong   2  weak    0
+        0x226  DSP reset (base 220)     x1
+        0x22A  DSP read                 x1
+    DMA controller                         strong   3  weak   56
+        0x000  ch0 addr                 x1
+        0x001  ch0 count                x2
+    PC speaker / PIT                       strong   0  weak   24   <-- no reliable hit
+    VGA DAC                                strong   6  weak    0
+        0x3C8  pel write index          x3
+        0x3C9  pel data                 x3
+    VGA sequencer / GC (planar, Mode X)    strong   0  weak    0   <-- no reliable hit
+    VGA status / retrace                   strong   6  weak    0
+        0x3DA  input status 1           x6
+    EGA-only                               strong   2  weak    0
+        0x3C2  misc output              x2
+    Game port                              strong   1  weak    0
+        0x201  joystick                 x1
+    Keyboard                               strong   1  weak    1
+        0x064  status                   x1
+    PIC                                    strong   0  weak    9   <-- no reliable hit
+    reliable hits on ports not in any group: 9
+        0xEE09 x1
+        0x5D57 x1
+        0x06EE x1
+        0xB100 x1
+        0x0DA9 x1
+        0xD7B1 x1
+        0xD7B2 x1
+        0xD7B3 x1
+        0x0065 x1
+
+=== _BALDRIC.EXE  104560 bytes
+    mov dx,imm16 + in/out sites: 46   (the reliable signal)
+    E4/E5/E6/E7 opcode bytes:    794   (mostly noise on an image this size -- see the docstring)
+    AdLib / OPL2                           strong   3  weak    0
+        0x388  register select          x3
+    Sound Blaster                          strong   2  weak    0
+        0x226  DSP reset (base 220)     x1
+        0x22A  DSP read                 x1
+    DMA controller                         strong   3  weak  129
+        0x000  ch0 addr                 x1
+        0x001  ch0 count                x2
+    PC speaker / PIT                       strong   0  weak   35   <-- no reliable hit
+    VGA DAC                                strong   6  weak    0
+        0x3C8  pel write index          x3
+        0x3C9  pel data                 x3
+    VGA sequencer / GC (planar, Mode X)    strong   2  weak    0
+        0x3C4  sequencer index          x2
+    VGA status / retrace                   strong   9  weak    0
+        0x3DA  input status 1           x9
+    EGA-only                               strong   2  weak    0
+        0x3C2  misc output              x2
+    Game port                              strong   1  weak    0
+        0x201  joystick                 x1
+    Keyboard                               strong   1  weak    1
+        0x064  status                   x1
+    PIC                                    strong   0  weak    8   <-- no reliable hit
+    reliable hits on ports not in any group: 12
+        0xB602 x5
+        0x0046 x2
+        0xA604 x1
+        0x0028 x1
+        0x0015 x1
+        0x09FB x1
+        0xB100 x1
+        0x1629 x1
+        0xD7B1 x1
+        0xD7B2 x1
+        0xD7B3 x1
+        0x0065 x1
+

@@ -1,0 +1,213 @@
+file                 _work/baron-baldric/BALDRIC.EXE
+file size            4096
+signature            b'MZ'
+
+e_cblp   bytes on last page        0  0x0000
+e_cp     pages of 512              8  0x0008
+e_crlc   relocations              32  0x0020
+e_cparhdr header paragraphs       10  = 160 bytes
+e_minalloc paragraphs            102  = 1632 bytes
+e_maxalloc paragraphs            102  = 1632 bytes
+e_ss:e_sp  initial stack      011C:0400
+e_csum   checksum                  0  0x0000
+e_cs:e_ip  entry point        0000:0095
+e_lfarlc reloc table offset       28  0x001C
+e_ovno   overlay number            0
+
+declared image size  4096
+actual file size     4096
+overlay past image   0
+load image (no hdr)  3936
+header bytes         160
+
+entry point file off 0x135 (309)
+entry bytes          9A 00 00 85 00 9A 00 00 19 00 55 89 E5 31 C0 9A 7C 02 85 00 BF 5E 01 1E 57 BF 00 00 0E 57 31 C0
+
+relocations read     32 of 32
+distinct reloc segs  4
+highest reloc seg    0x0085
+first 8              0000:0098, 0000:009D, 0000:00A7, 0000:00B9, 0000:00BE, 0000:00C3, 0000:00CC, 0000:00DB
+
+packer magic scan    17 signatures, 0 hits
+  none -- which proves nothing on its own; see the entropy below
+
+entropy profile, 4096-byte windows
+  0x000000   4096  6.756  <-- entry point
+  whole file          6.756
+
+longest zero run     71 bytes at 0xFAB
+zero bytes total     565 (13.79 %)
+
+file                 _work/baron-baldric/CONFIG.EXE
+file size            54560
+signature            b'MZ'
+
+e_cblp   bytes on last page      288  0x0120
+e_cp     pages of 512            107  0x006B
+e_crlc   relocations            1997  0x07CD
+e_cparhdr header paragraphs      501  = 8016 bytes
+e_minalloc paragraphs           2457  = 39312 bytes
+e_maxalloc paragraphs          32000  = 512000 bytes
+e_ss:e_sp  initial stack      10F6:4000
+e_csum   checksum                  0  0x0000
+e_cs:e_ip  entry point        0000:0823
+e_lfarlc reloc table offset       28  0x001C
+e_ovno   overlay number            0
+
+declared image size  54560
+actual file size     54560
+overlay past image   0
+load image (no hdr)  46544
+header bytes         8016
+
+entry point file off 0x2773 (10099)
+entry bytes          9A 00 00 21 0A 9A 0D 00 B6 09 9A 9F 31 9B 06 9A C0 0D B7 05 9A 28 00 AD 05 9A BC 14 5D 04 9A 00
+
+relocations read     1997 of 1997
+distinct reloc segs  16
+highest reloc seg    0x0A21
+first 8              0000:0008, 0000:0011, 0000:0038, 0000:0050, 0000:0062, 0000:007E, 0000:009A, 0000:00A3
+
+packer magic scan    17 signatures, 0 hits
+  none -- which proves nothing on its own; see the entropy below
+
+entropy profile, 4096-byte windows
+  0x000000   4096  5.556
+  0x001000   4096  5.502  <-- end of header
+  0x002000   4096  6.083  <-- entry point
+  0x003000   4096  5.104
+  0x004000   4096  6.551
+  0x005000   4096  6.786
+  0x006000   4096  5.680
+  0x007000   4096  5.864
+  0x008000   4096  5.344
+  0x009000   4096  5.453
+  0x00A000   4096  5.038
+  0x00B000   4096  6.090
+  0x00C000   4096  6.998
+  0x00D000   1312  6.385
+  whole file          6.558
+
+longest zero run     46 bytes at 0x52F6
+zero bytes total     2688 (4.93 %)
+
+file                 _work/baron-baldric/INTRO.EXE
+file size            64928
+signature            b'MZ'
+
+e_cblp   bytes on last page      416  0x01A0
+e_cp     pages of 512            127  0x007F
+e_crlc   relocations            2121  0x0849
+e_cparhdr header paragraphs      532  = 8512 bytes
+e_minalloc paragraphs           2465  = 39440 bytes
+e_maxalloc paragraphs          32000  = 512000 bytes
+e_ss:e_sp  initial stack      1367:4000
+e_csum   checksum                  0  0x0000
+e_cs:e_ip  entry point        0000:25CF
+e_lfarlc reloc table offset       28  0x001C
+e_ovno   overlay number            0
+
+declared image size  64928
+actual file size     64928
+overlay past image   0
+load image (no hdr)  56416
+header bytes         8512
+
+entry point file off 0x470F (18191)
+entry bytes          9A 00 00 42 0C 9A 0D 00 E0 0B 9A 9F 31 BC 08 9A AC 1C EE 06 9A C0 0D 03 06 9A BC 14 B3 04 9A D3
+
+relocations read     2121 of 2121
+distinct reloc segs  18
+highest reloc seg    0x0C42
+first 8              0000:000C, 0000:002B, 0000:00A1, 0000:00BF, 0000:00CE, 0000:00E9, 0000:00F3, 0000:00FA
+
+packer magic scan    17 signatures, 0 hits
+  none -- which proves nothing on its own; see the entropy below
+
+entropy profile, 4096-byte windows
+  0x000000   4096  5.626
+  0x001000   4096  5.408
+  0x002000   4096  6.019  <-- end of header
+  0x003000   4096  5.513
+  0x004000   4096  6.382  <-- entry point
+  0x005000   4096  6.791
+  0x006000   4096  6.543
+  0x007000   4096  5.566
+  0x008000   4096  5.623
+  0x009000   4096  5.293
+  0x00A000   4096  6.102
+  0x00B000   4096  5.563
+  0x00C000   4096  5.069
+  0x00D000   4096  5.696
+  0x00E000   4096  7.031
+  0x00F000   3488  6.771
+  whole file          6.699
+
+longest zero run     46 bytes at 0x5A77
+zero bytes total     2833 (4.36 %)
+
+file                 _work/baron-baldric/_BALDRIC.EXE
+file size            104560
+signature            b'MZ'
+
+e_cblp   bytes on last page      112  0x0070
+e_cp     pages of 512            205  0x00CD
+e_crlc   relocations            3291  0x0CDB
+e_cparhdr header paragraphs      825  = 13200 bytes
+e_minalloc paragraphs           3445  = 55120 bytes
+e_maxalloc paragraphs          36875  = 590000 bytes
+e_ss:e_sp  initial stack      1FC3:4000
+e_csum   checksum                  0  0x0000
+e_cs:e_ip  entry point        0000:9BCF
+e_lfarlc reloc table offset       28  0x001C
+e_ovno   overlay number            0
+
+declared image size  104560
+actual file size     104560
+overlay past image   0
+load image (no hdr)  91360
+header bytes         13200
+
+entry point file off 0xCF5F (53087)
+entry bytes          9A 00 00 BB 14 9A 0D 00 59 14 9A 9F 31 35 11 9A F6 14 E1 0F 9A C0 0D F6 0E 9A 28 00 72 0E 9A 0E
+
+relocations read     3291 of 3291
+distinct reloc segs  19
+highest reloc seg    0x14BB
+first 8              0000:004D, 0000:0055, 0000:006B, 0000:0075, 0000:008D, 0000:00A8, 0000:00B5, 0000:00C4
+
+packer magic scan    17 signatures, 0 hits
+  none -- which proves nothing on its own; see the entropy below
+
+entropy profile, 4096-byte windows
+  0x000000   4096  4.819
+  0x001000   4096  5.825
+  0x002000   4096  5.562
+  0x003000   4096  6.621  <-- end of header
+  0x004000   4096  6.182
+  0x005000   4096  5.973
+  0x006000   4096  5.956
+  0x007000   4096  6.414
+  0x008000   4096  6.323
+  0x009000   4096  6.315
+  0x00A000   4096  6.367
+  0x00B000   4096  6.264
+  0x00C000   4096  6.346  <-- entry point
+  0x00D000   4096  5.789
+  0x00E000   4096  6.037
+  0x00F000   4096  6.398
+  0x010000   4096  6.840
+  0x011000   4096  6.842
+  0x012000   4096  5.735
+  0x013000   4096  5.153
+  0x014000   4096  5.936
+  0x015000   4096  5.459
+  0x016000   4096  5.129
+  0x017000   4096  6.524
+  0x018000   4096  6.989
+  0x019000   2160  6.600
+  whole file          6.875
+
+longest zero run     46 bytes at 0x10639
+zero bytes total     7529 (7.20 %)
+

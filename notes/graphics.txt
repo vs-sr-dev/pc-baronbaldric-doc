@@ -1,0 +1,103 @@
+=== BALDRIC
+  grid  000_BALDFNT.FNT           5824  91 cells of 8x8 (remainder 0), 1 all-zero, 2 distinct indices
+  pal   001_BALDRIC.BWP            768  256 entries  max=63  6-bit VGA DAC  256 greyscale entries
+  ----  002_BALDRIC.SFX          32472  not a graphic shape handled here
+  grid  003_BALDRIC.CHR          35840  140 cells of 16x16 (remainder 0), 10 all-zero, 16 distinct indices
+  chain 004_BALDRIC.FNT           6120  90 glyphs, end 6120/6120 EXACT, sizes: 8x8 x90
+  ----  005_BALDRIC.HSC            105  not a graphic shape handled here
+  ----  006_BALDRIC.LSG              8  not a graphic shape handled here
+  ----  007_BALDRIC.MAP          16770  not a graphic shape handled here
+  pal   008_BALDRIC.PAL            768  256 entries  max=63  6-bit VGA DAC  17 greyscale entries
+  ----  009_BALDRIC.SPR         144567  not a graphic shape handled here
+  grid  010_BALDRICB.CHR         35840  140 cells of 16x16 (remainder 0), 2 all-zero, 16 distinct indices
+  grid  011_BFONT2.FNT            5824  91 cells of 8x8 (remainder 0), 1 all-zero, 2 distinct indices
+  pal   012_BYE.PAL                768  256 entries  max=63  6-bit VGA DAC  23 greyscale entries
+  grid  013_DIGIT.FNT              640  10 cells of 8x8 (remainder 0), 0 all-zero, 3 distinct indices
+  ----  014_DT0                    680  not a graphic shape handled here
+  ----  015_DT1                    680  not a graphic shape handled here
+  ----  016_DT2                    680  not a graphic shape handled here
+  ----  017_DT3                    680  not a graphic shape handled here
+  ----  018_DT4                    680  not a graphic shape handled here
+  ----  019_DT5                    680  not a graphic shape handled here
+  ----  020_DT6                    680  not a graphic shape handled here
+  ----  021_DT7                    680  not a graphic shape handled here
+  ----  022_DT8                    680  not a graphic shape handled here
+  ----  023_DT9                    680  not a graphic shape handled here
+  ----  024_HIT1.BIN               556  not a graphic shape handled here
+  ----  025_HIT10.BIN             1140  not a graphic shape handled here
+  ----  026_HIT2.BIN               818  not a graphic shape handled here
+  ----  027_HIT3.BIN               659  not a graphic shape handled here
+  ----  028_HIT4.BIN              1104  not a graphic shape handled here
+  ----  029_HIT5.BIN              1336  not a graphic shape handled here
+  ----  030_HIT6.BIN              1295  not a graphic shape handled here
+  ----  031_HIT7.BIN              1090  not a graphic shape handled here
+  ----  032_HIT8.BIN              1039  not a graphic shape handled here
+  ----  033_HIT9.BIN              1502  not a graphic shape handled here
+  ----  034_LEV1.MAP              3520  not a graphic shape handled here
+  ----  035_LEV10.MAP             3520  not a graphic shape handled here
+  ----  036_LEV11.MAP             3520  not a graphic shape handled here
+  ----  037_LEV2.MAP              3520  not a graphic shape handled here
+  ----  038_LEV3.MAP              3520  not a graphic shape handled here
+  ----  039_LEV4.MAP              3520  not a graphic shape handled here
+  ----  040_LEV5.MAP              3520  not a graphic shape handled here
+  ----  041_LEV6.MAP              3520  not a graphic shape handled here
+  ----  042_LEV7.MAP              3520  not a graphic shape handled here
+  ----  043_LEV8.MAP              3520  not a graphic shape handled here
+  ----  044_LEV9.MAP              3520  not a graphic shape handled here
+  ----  045_MUSIC.DTA             9000  not a graphic shape handled here
+  chain 046_REWARD.ICO          115248  68 images, end 115248/115248 EXACT, 114976 pixels
+        sizes: 32x22 x22, 32x32 x18, 48x48 x9, 48x43 x8, 32x38 x5, 48x38 x3, 16x48 x2, 192x160 x1
+  ----  047_DEMO2.RUN              363  not a graphic shape handled here
+  rle   048_BALDRIC.OPR          36196  -> 64000 bytes (1.0000 x 320x200), consumed 36194/36196, ratio 0.566, 32 distinct indices
+  ----  049_BALDRIC.INS             77  not a graphic shape handled here
+  rle   050_BALDRIC.KEY          36440  -> 64251 bytes (1.0039 x 320x200), consumed 36440/36440, ratio 0.569, 17 distinct indices
+  rle   051_GRAPH.INT            53994  -> 64251 bytes (1.0039 x 320x200), consumed 53994/53994, ratio 0.844, 32 distinct indices
+  chain 052_BALDY.ICO            77864  35 images, end 77864/77864 EXACT, 77724 pixels
+        sizes: 64x44 x10, 16x16 x4, 64x24 x3, 48x48 x3, 32x20 x2, 32x32 x2, 16x13 x2, 320x12 x1
+
+=== CONFIG
+  pal   000_CONFIG.PAL             768  256 entries  max=63  6-bit VGA DAC  25 greyscale entries
+  grid  001_FLAT.FNT              5824  91 cells of 8x8 (remainder 0), 1 all-zero, 6 distinct indices
+  rle   002_CONFIG.INT           11628  -> 64153 bytes (1.0024 x 320x200), consumed 11628/11628, ratio 0.182, 13 distinct indices
+  chain 003_CONFIG.ICO           25368  7 images, end 25368/25368 EXACT, 25340 pixels
+        sizes: 12x13 x3, 96x52 x2, 212x52 x1, 92x42 x1
+
+=== INTRO
+  grid  000_BALDFNT.FNT           5824  91 cells of 8x8 (remainder 0), 1 all-zero, 2 distinct indices
+  chain 001_SC1.BBK              12352  8 images, end 12352/12352 EXACT, 12320 pixels
+        sizes: 96x30 x2, 48x37 x1, 16x7 x1, 32x29 x1, 96x20 x1, 96x9 x1, 96x10 x1
+  chain 002_SC2.BBK             121656  14 images, end 121656/121656 EXACT, 121600 pixels
+        sizes: 96x110 x7, 80x60 x5, 96x80 x1, 320x50 x1
+  rle   003_SC2B.INT             33362  -> 64000 bytes (1.0000 x 320x200), consumed 33362/33362, ratio 0.521, 27 distinct indices
+  chain 004_SC3.BBK              40864  12 images, end 40864/40864 EXACT, 40816 pixels
+        sizes: 48x56 x7, 64x65 x4, 80x67 x1
+  chain 005_SC4.BBK             199516  19 images, end 199516/199516 EXACT, 199440 pixels
+        sizes: 96x104 x11, 96x123 x6, 80x105 x1, 96x108 x1
+  chain 006_SC5.BBK              62728  18 images, end 62728/62728 EXACT, 62656 pixels
+        sizes: 48x80 x13, 48x48 x4, 64x55 x1
+  chain 007_SC6.BBK              35328  16 images, end 35328/35328 EXACT, 35264 pixels
+        sizes: 48x20 x8, 16x20 x4, 64x41 x1, 96x41 x1, 96x39 x1, 320x50 x1
+  rle   008_SC6B.INT             26552  -> 64000 bytes (1.0000 x 320x200), consumed 26552/26552, ratio 0.415, 27 distinct indices
+  rle   009_SCB1.INT             23946  -> 64233 bytes (1.0036 x 320x200), consumed 23946/23946, ratio 0.374, 27 distinct indices
+  rle   010_SCB2.INT             33296  -> 64000 bytes (1.0000 x 320x200), consumed 33296/33296, ratio 0.520, 27 distinct indices
+  rle   011_SCB3.INT             26842  -> 64000 bytes (1.0000 x 320x200), consumed 26842/26842, ratio 0.419, 29 distinct indices
+  rle   012_SCB4.INT             26490  -> 64000 bytes (1.0000 x 320x200), consumed 26490/26490, ratio 0.414, 23 distinct indices
+  rle   013_SCB5.INT             42706  -> 64000 bytes (1.0000 x 320x200), consumed 42706/42706, ratio 0.667, 28 distinct indices
+  rle   014_SCB6.INT             27176  -> 64000 bytes (1.0000 x 320x200), consumed 27176/27176, ratio 0.425, 27 distinct indices
+  rle   015_SCBOPS.INT           23770  -> 64000 bytes (1.0000 x 320x200), consumed 23770/23770, ratio 0.371, 34 distinct indices
+  pal   016_SCP1.PAL               768  256 entries  max=63  6-bit VGA DAC  14 greyscale entries
+  pal   017_SCP2.PAL               768  256 entries  max=63  6-bit VGA DAC  24 greyscale entries
+  pal   018_SCP3.PAL               768  256 entries  max=63  6-bit VGA DAC  11 greyscale entries
+  pal   019_SCP4.PAL               768  256 entries  max=63  6-bit VGA DAC  11 greyscale entries
+  pal   020_SCP5.PAL               768  256 entries  max=63  6-bit VGA DAC  10 greyscale entries
+  pal   021_SCP6.PAL               768  256 entries  max=63  6-bit VGA DAC  24 greyscale entries
+  pal   022_SCPOPS.PAL             768  256 entries  max=63  6-bit VGA DAC  24 greyscale entries
+  grid  023_BFONT2.FNT            5824  91 cells of 8x8 (remainder 0), 1 all-zero, 2 distinct indices
+  ----  024_SC_2B.SAM            54641  not a graphic shape handled here
+  ----  025_SC_2A.SAM            44621  not a graphic shape handled here
+  ----  026_SC_3.SAM             47356  not a graphic shape handled here
+  ----  027_SC_4.SAM             52487  not a graphic shape handled here
+  ----  028_SC_5.SAM             57531  not a graphic shape handled here
+  ----  029_SC_6A.SAM            40786  not a graphic shape handled here
+  ----  030_SC_6B.SAM            38595  not a graphic shape handled here
+
